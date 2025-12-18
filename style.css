@@ -1,0 +1,152 @@
+:root {
+    --bg-color: #131314;
+    --input-bg: #1e1f20;
+    --text-white: #ffffff;
+}
+
+body {
+    /* ضع رابط الصورة التي تريدها بين القوسين */
+    background: url('https://images.unsplash.com/photo-1765912679255-57c3dd2f2ad7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxOXx8fGVufDB8fHx8fA%3D%3D') no-repeat center center fixed;
+
+    /* لجعل الصورة تغطي الشاشة بالكامل دون تكرار */
+    background-size: cover;
+
+    /* لإضافة طبقة داكنة خفيفة فوق الصورة لجعل النص واضحاً */
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+
+    color: white;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+}
+
+.container {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gradient-text {
+    font-size: 45px;
+    background: linear-gradient(to right, #4285f4, #d96570);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 15vh;
+}
+
+.input-container {
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    background: linear-gradient(transparent, var(--bg-color) 50%);
+
+    .input-wrapper {
+        background: rgba(255, 255, 255, 0.1) !important;
+        /* شفافية 10% */
+        backdrop-filter: blur(10px);
+        /* تأثير زجاج ضبابي */
+        border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    }
+}
+
+.input-wrapper {
+    width: 100%;
+    max-width: 750px;
+    background: var(--input-bg);
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+#userInput {
+    flex: 1;
+    background: none;
+    border: none;
+    color: white;
+    padding: 10px;
+    outline: none;
+    font-size: 17px;
+}
+
+/* الأيقونات SVG */
+.icon-btn {
+    background: none;
+    border: none;
+    color: #c4c7c5;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    transition: 0.2s;
+}
+
+.icon-btn:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.send-btn {
+    background: #4285f4;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.response-content {
+    max-width: 750px;
+    line-height: 1.8;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+#image-preview-area img {
+    max-width: 150px;
+    border-radius: 10px;
+    border: 2px solid #4285f4;
+    margin-bottom: 20px;
+}
+
+.send-btn {
+    background: #444;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.send-btn.active {
+    background: #4285f4;
+}
+
+.copy-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
